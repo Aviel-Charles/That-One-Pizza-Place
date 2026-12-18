@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="toppings.css">
+    <script src="gourmet.js" defer></script>
+    <title>Slices</title>
+</head>
+
+<style>
+body {
+    background-image:
+        linear-gradient(rgba(255, 255, 255, 0.5),
+                        rgba(255, 255, 255, 0.5)),
+        url("images/The Pizza is Normal.png");
+
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+}
+
+/* Pizza image sizing */
+.pizzaImage {
+    width: 300px;
+    max-width: 90%;
+    height: auto;
+    border: 3px solid red;
+    border-radius: 10px;
+}
+
+/* Selected pizza display */
+#pizzaDisplay {
+    margin: 20px;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 5px;
+    cursor: pointer;
+}
+</style>
+
+<body>
+
+<header>(We've just shown up so there's only a few types here.)</header>
+
+<main>
+
+<h1>Press the pizza type to see your options</h1>
+
+<!-- Currently selected pizza -->
+<div id="pizzaDisplay">
+    <h2 id="pizzaName">Plain "pizza"</h2>
+
+    <img id="pizzaImage"
+         class="pizzaImage"
+         src="images/plane.jpg"
+         alt="Plain pizza">
+
+    <p id="pizzaDescription">
+        You get a discount depending on how desperate you are.
+    </p>
+</div>
+
+<h6>Note that the end result pizza may look different from the image provided.</h6>
+
+<!-- Pizza selection buttons -->
+<button type="button" onclick="selectPizza('cheese')">
+    Cheese
+</button>
+
+<button type="button" onclick="selectPizza('pepperoni')">
+    Pepperoni
+</button>
+
+<button type="button" onclick="selectPizza('hawaiian')">
+    Hawaiian
+</button>
+
+<h2>
+    See what you want? Make a submission to get one <br>
+    <a title="I swear it's fun" href="pizza-form.html">
+        <b class="highlightBold">To go</b>
+    </a>
+</h2>
+
+</main>
+</body>
+</html>

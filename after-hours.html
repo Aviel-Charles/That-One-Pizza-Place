@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>After Hours</title>
+</head>
+
+<style>
+body {
+    background-image:
+        linear-gradient(rgba(255, 255, 255, 0.5),
+                        rgba(255, 255, 255, 0.5)), url("images/it do be.jpg");
+}
+</style>
+
+<body>
+<main>
+
+    <!-- Current time of submission -->
+    <h1 id="demo"></h1>
+    <h2>All in a day's work</h2>
+
+    <p>Can't have a pizza place without a back alley, even online!
+        <br>
+        Might as well turn back though. Maybe there's something else you'll want to see.
+    </p>
+
+    <h3>
+        <a title="Minor surprise" href="mario.html">
+            Back to title screen
+        </a>
+    </h3>
+
+</main>
+
+<script>
+// Get the current date and time.
+const d = new Date();
+
+// Display the date and time on the page.
+document.getElementById("demo").textContent = d.toLocaleString();
+</script>
+
+</body>
+</html>
